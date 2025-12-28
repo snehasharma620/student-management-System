@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="navbar">
+    Placement Dashboard
+</div>
+
+<div class="table-container">
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>CGPA</th>
+            <th>Attendance</th>
+            <th>Skills</th>
+            <th>Internships</th>
+            <th>Result</th>
+            <th>Probability</th>
+        </tr>
+
+{% for s in students %}
+<tr>
+    <td>{{ s.id }}</td>
+    <td>{{ s.name }}</td>
+    <td>{{ s.cgpa }}</td>
+    <td>{{ s.attendance }}</td>
+    <td>{{ s.skills }}</td>
+    <td>{{ s.internships }}</td>
+    <td>{{ s.result }}</td>
+    <td>{{ s.probability }}%</td>
+</tr>
+{% endfor %}
+
+    </table>
+
+    <div class="link">
+        <a href="/">Go Back</a>
+    </div>
+</div>
+
+</body>
+</html>

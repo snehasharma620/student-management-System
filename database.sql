@@ -1,0 +1,3 @@
+ALTER TABLE students
+ADD COLUMN result VARCHAR(20),
+ADD COLUMN probability FLOAT;

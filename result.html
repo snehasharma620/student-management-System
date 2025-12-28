@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="navbar">
+    Prediction Result
+</div>
+
+<div class="container result-box">
+    <h2>Status: {{ status }}</h2>
+    <p><b>Placement Probability:</b> {{ probability }}%</p>
+
+    <div class="link">
+        <a href="/">Go Back</a> |
+        <a href="/dashboard">Dashboard</a>
+    </div>
+</div>
+
+</body>
+</html>
